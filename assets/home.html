@@ -1,0 +1,20 @@
+<section class="concept-atlas" aria-label="Concept atlas">
+  <div class="atlas-toolbar">
+    <select id="concept-picker" aria-label="Choose a concept"></select>
+    <label class="map-option"><input id="show-proposals" type="checkbox"> Unwritten pages</label>
+  </div>
+    <div class="graph-panel">
+      <svg id="concept-map" role="group" aria-label="Concept graph. Select a concept to open its page; the 3D button turns it into a cloud that can be rotated." tabindex="0">
+        <g id="graph-clouds"></g><g id="graph-edges"></g><g id="graph-nodes"></g><g id="graph-names"></g>
+      </svg>
+      <p id="graph-hint">Zoom in for names</p>
+      <p id="graph-empty" hidden>No concepts have been added yet.</p>
+      <div class="graph-zoom" role="group" aria-label="Map controls"><button type="button" id="zoom-out" aria-label="Zoom out">−</button><button type="button" id="fit-graph" aria-label="Fit map">Fit</button><button type="button" id="zoom-in" aria-label="Zoom in">+</button><button type="button" id="view-3d" aria-pressed="false" aria-label="Show in 3D">3D</button></div>
+      <div class="graph-legend"><span><i class="page-dot"></i>Page</span><span id="unwritten-legend" hidden><i class="missing-dot"></i>No page yet</span></div>
+    </div>
+    <nav id="project-legend" class="project-legend" aria-label="Projects" hidden></nav>
+  <noscript><p>Browse the pages:</p><ul>{{PAGE_LINKS}}</ul></noscript>
+</section>
+{{PAGE_LIST}}
+<details class="home-text"><summary>About this page</summary>{{HOME_TEXT}}{{HOME_VIEWS}}</details>
+<script id="concept-graph-data" type="application/json">{{GRAPH_DATA}}</script>

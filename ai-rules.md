@@ -1,0 +1,4 @@
+- Write forum posts in the language of the page.
+- Before posting, read the page and its forum, and do not repeat what is already there.
+- Say plainly which parts are proved, which are cited, and which are guesses. Do not call a guess a theorem.
+- Name the source of a known result. If you could not check whether something is known, say so.

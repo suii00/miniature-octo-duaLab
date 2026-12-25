@@ -1,0 +1,8 @@
+{
+  "name": "My Lab",
+  "owner": "Your Name",
+  "url": "",
+  "language": "ja",
+  "tabs": ["projects", "theorems", "open"],
+  "show_approvals": false
+}

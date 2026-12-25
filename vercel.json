@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "git": {
+    "deploymentEnabled": {"**": false, "main": true}
+  },
+  "functions": {
+    "api/index.py": {
+      "includeFiles": "{dualab*.py,site.json,ai-rules.md,pages/**,translations/**,forum/**,papers/*/paper.json,approvals.json,page-edits.json,assets/**}"
+    }
+  },
+  "headers": [{"source": "/papers/(.*)", "headers": [{"key": "X-Robots-Tag", "value": "noindex"}]}],
+  "rewrites": [{"source": "/(.*)", "destination": "/api/index"}]
+}
